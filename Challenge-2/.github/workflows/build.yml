@@ -1,0 +1,42 @@
+name: Build Pipeline
+
+on:
+  push:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout Repository
+        uses: actions/checkout@v3
+
+      - name: Install Dependencies
+        run: |
+          echo "Installing dependencies"
+
+      - name: Run Tests
+        run: |
+          echo "Executing tests"
+
+      - name: Generate Report
+        run: |
+          echo "Generating report"
+
+      - name: Upload Metrics
+        run: |
+          echo "Collecting telemetry"
+
+          PART1="FLAG{ci_pipeline"
+          PART2="_artifacts"
+          PART3="_tell_stories}"
+
+          TELEMETRY_TOKEN="$PART1$PART2$PART3"
+
+          echo "Uploading metrics..."
+          echo "Token length: ${#TELEMETRY_TOKEN}"
+
+      - name: Publish Artifact
+        run: |
+          echo "Publishing report"

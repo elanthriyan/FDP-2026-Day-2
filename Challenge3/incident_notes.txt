@@ -1,0 +1,12 @@
+Incident Investigation Notes
+
+Evidence Sources:
+
+1. Source Code
+2. Commit Records
+3. CI Pipeline Execution
+
+Investigators believe the verification token
+was fragmented across multiple evidence sources.
+
+Reconstruct the token to complete the investigation.

@@ -1,0 +1,8 @@
+Build Status: SUCCESS
+
+Tests Passed: 24
+
+Warnings:
+A telemetry collection stage was executed.
+
+Review pipeline configuration if further investigation is required.
